@@ -1,4 +1,4 @@
-Welcome to the DAG wiki!
+Welcome to the DAF wiki!
 
 [www.daf.ag](https://www.daf.ag/)
 
